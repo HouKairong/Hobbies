@@ -73,6 +73,24 @@ const galleryImages = {
     title: `Books ${i + 1}`,
   })),
 
+  movies: [
+    "purpose/movies/1.png",
+    "purpose/movies/2.png",
+    "purpose/movies/3.png",
+    "purpose/movies/4.png",
+    "purpose/movies/5.png",
+    "purpose/movies/6.png",
+    "purpose/movies/7.png",
+    "purpose/movies/8.png",
+    "purpose/movies/9.png",
+    "purpose/movies/10.png",
+    "purpose/movies/11.png",
+    "purpose/purpose.png",
+  ].map((path, i) => ({
+    src: `${basePath}images/${path}`,
+    title: `Movies ${i + 1}`,
+  })),
+
   manga: [
     "purpose/manga/alice.png",
     "purpose/manga/demon.png",

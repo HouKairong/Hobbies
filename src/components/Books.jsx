@@ -389,6 +389,25 @@ const getRelatedMedia = (seriesName) => {
                   label: "Assassin's Creed Odyssey",
                   target: "Assassin's Creed Odyssey",
                 },
+                { label: "God of War", target: "God of War" },
+                { label: "God of War 2", target: "God of War 2" },
+                {
+                  label: "God of War Ghost of Sparta",
+                  target: "God of War Ghost of Sparta",
+                },
+                {
+                  label: "God of War Chains of Olympus",
+                  target: "God of War Chains of Olympus",
+                },
+                {
+                  label: "God of War Wstąpienie",
+                  target: "God of War Wstąpienie",
+                },
+                { label: "God of War 3", target: "God of War 3" },
+                {
+                  label: "God of War Sons of Sparta",
+                  target: "God of War Sons of Sparta",
+                },
               ]
             : seriesName === "Mitologia Nordycka"
               ? [
@@ -465,34 +484,40 @@ const getRelatedMedia = (seriesName) => {
         : seriesName === "Mitologia Nordycka"
           ? [
               { label: "Ragnarok", target: "Ragnarok" },
+              { label: "Supernatural", target: "Supernatural" },
               { label: "Wikingowie", target: "Wikingowie" },
               { label: "Wikingowie Walhalla", target: "Wikingowie Walhalla" },
               { label: "Gra o Tron", target: "Gra o Tron" },
               { label: "Wiedźmin Netflix", target: "Wiedźmin Netflix" },
               { label: "Jeźdźcy smoków", target: "Jeźdźcy smoków" },
             ]
-          : seriesName === "Death Note"
+          : seriesName === "Obrona Sokratesa"
             ? [
-                { label: "Death Note", target: "Death Note" },
-                { label: "Death Note 2015", target: "Death Note 2015" },
-                {
-                  label: "Persona Trinity Soul",
-                  target: "Persona Trinity Soul",
-                },
-                {
-                  label: "Persona 4 The Animation",
-                  target: "Persona 4 The Animation",
-                },
-                {
-                  label: "Persona 4 Golden The Animation",
-                  target: "Persona 4 Golden The Animation",
-                },
-                {
-                  label: "Persona 5 The Animation",
-                  target: "Persona 5 The Animation",
-                },
+                { label: "Herkules", target: "Herkules" },
+                { label: "Better Call Saul", target: "Better Call Saul" },
               ]
-            : findMatches(seriesData),
+            : seriesName === "Death Note"
+              ? [
+                  { label: "Death Note", target: "Death Note" },
+                  { label: "Death Note 2015", target: "Death Note 2015" },
+                  {
+                    label: "Persona Trinity Soul",
+                    target: "Persona Trinity Soul",
+                  },
+                  {
+                    label: "Persona 4 The Animation",
+                    target: "Persona 4 The Animation",
+                  },
+                  {
+                    label: "Persona 4 Golden The Animation",
+                    target: "Persona 4 Golden The Animation",
+                  },
+                  {
+                    label: "Persona 5 The Animation",
+                    target: "Persona 5 The Animation",
+                  },
+                ]
+              : findMatches(seriesData),
     movies:
       seriesName === "Wiedźmin"
         ? [
@@ -518,7 +543,12 @@ const getRelatedMedia = (seriesName) => {
         : seriesName === "Pieśń Lodu i Ognia"
           ? [{ label: "Śródziemie", target: "Śródziemie" }]
           : seriesName === "Obrona Sokratesa"
-            ? [{ label: "Sokrates", target: "Sokrates" }]
+            ? [
+                { label: "Sokrates", target: "Sokrates" },
+                { label: "Herkules", target: "Herkules" },
+                { label: "Starcie Tytanów", target: "Starcie Tytanów" },
+                { label: "Odyseja", target: "Odyseja" },
+              ]
             : seriesName === "Jak Wytresować Smoka"
               ? [
                   {

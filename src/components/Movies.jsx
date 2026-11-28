@@ -2,6 +2,7 @@ import "./Movies.css";
 import { useState, useRef, useEffect } from "react";
 import moviesDescriptions from "../data/moviesDescriptions";
 import movies from "../data/movies";
+import GalleryModal from "../elements/GalleryModal";
 import {
   readMovieStatuses,
   subscribeToMovieStatuses,
@@ -52,6 +53,7 @@ const Movies = () => {
   const [selectedSeries, setSelectedSeries] = useState(null);
   const [selectedPart, setSelectedPart] = useState(null);
   const [movieChoiceOptions, setMovieChoiceOptions] = useState(null);
+  const [isGalleryOpen, setIsGalleryOpen] = useState(false);
   const [itemStatuses, setItemStatuses] = useState(() => readMovieStatuses());
 
   const statusOptions = [
@@ -272,12 +274,18 @@ const Movies = () => {
     setOpenSubgroup(openSubgroup === group ? null : group);
   };
 
+  const selectedCategoryData = movies[selectedCategory];
   const groupedMovieCategories = new Set([
     "Boska Komedia",
     "Maraton 1",
+    "Maraton 1 (Wizard101)",
     "Maraton 2",
+    "Maraton 2 (Pirate101)",
+    "Maraton 3 (Persona 5 Royal)",
   ]);
-  const isGroupedMovieCategory = groupedMovieCategories.has(selectedCategory);
+  const isGroupedMovieCategory =
+    groupedMovieCategories.has(selectedCategory) ||
+    (!!selectedCategoryData && !Array.isArray(selectedCategoryData));
   const isHTTYD = selectedSeries?.title === "Jak Wytresować Smoka";
 
   const getMovieStatusKey = (title, partTitle = null) => {
@@ -418,48 +426,50 @@ const Movies = () => {
         </div>
 
         {/* Zwykłe kategorie */}
-        {!isGroupedMovieCategory && selectedCategory && (
-          <ul className="movies-list">
-            {movies[selectedCategory]
-              .filter((series) => filterByStatus(series))
-              .map((series) => {
-                const itemKey = getMovieStatusKey(series.title);
-                const currentStatus = getMovieStatusForSeries(series);
+        {!isGroupedMovieCategory &&
+          selectedCategory &&
+          Array.isArray(movies[selectedCategory]) && (
+            <ul className="movies-list">
+              {movies[selectedCategory]
+                .filter((series) => filterByStatus(series))
+                .map((series) => {
+                  const itemKey = getMovieStatusKey(series.title);
+                  const currentStatus = getMovieStatusForSeries(series);
 
-                return (
-                  <li
-                    key={series.title}
-                    className={`movies-item clickable ${currentStatus ? `item-status-${currentStatus}` : ""}`}
-                    onClick={() => handleSeriesClick(series)}
-                  >
-                    <div className="movies-item-content">
-                      <span>{series.title}</span>
+                  return (
+                    <li
+                      key={series.title}
+                      className={`movies-item clickable ${currentStatus ? `item-status-${currentStatus}` : ""}`}
+                      onClick={() => handleSeriesClick(series)}
+                    >
+                      <div className="movies-item-content">
+                        <span>{series.title}</span>
 
-                      {(!series.parts || series.parts.length === 0) && (
-                        <div className="status-control">
-                          {statusOptions.map((option) => (
-                            <button
-                              key={option.value}
-                              type="button"
-                              className={`status-button status-${option.value} ${
-                                currentStatus === option.value ? "active" : ""
-                              }`}
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                updateStatus(itemKey, option.value);
-                              }}
-                            >
-                              {option.label}
-                            </button>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  </li>
-                );
-              })}
-          </ul>
-        )}
+                        {(!series.parts || series.parts.length === 0) && (
+                          <div className="status-control">
+                            {statusOptions.map((option) => (
+                              <button
+                                key={option.value}
+                                type="button"
+                                className={`status-button status-${option.value} ${
+                                  currentStatus === option.value ? "active" : ""
+                                }`}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  updateStatus(itemKey, option.value);
+                                }}
+                              >
+                                {option.label}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    </li>
+                  );
+                })}
+            </ul>
+          )}
 
         {isGroupedMovieCategory &&
           Object.keys(movies[selectedCategory] || {}).map((group) => (
@@ -634,6 +644,22 @@ const Movies = () => {
             <h4>{selectedPart.title}</h4>
             <p>{selectedPart.description}</p>
           </div>
+        )}
+
+        <div className="dogs-purpose-section">
+          <button
+            className="dogs-purpose-button"
+            onClick={() => setIsGalleryOpen(true)}
+          >
+            A Dog's Purpose
+          </button>
+        </div>
+
+        {isGalleryOpen && (
+          <GalleryModal
+            galleryType="movies"
+            onClose={() => setIsGalleryOpen(false)}
+          />
         )}
       </div>
     </div>
