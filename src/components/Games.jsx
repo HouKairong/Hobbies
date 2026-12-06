@@ -68,6 +68,8 @@ const gameTitleYears = {
   "Ori and The Blind Forest": 2015,
   "Ori and The Will of The Wisps": 2020,
   "Warhammer 40,000 Dawn of War": 2004,
+  "Warhammer 40,000 Dawn of War 2": 2009,
+  "Warhammer 40,000 Mechanicus": 2018,
   "Warhammer 40,000 Space Marine": 2011,
   "Warhammer 40,000 Space Marine 2": 2024,
   "Warhammer 40,000 Boltgun": 2023,

@@ -100,6 +100,14 @@ const gamesData = [
     ],
   },
   {
+    title: "Warhammer 40,000 Dawn of War 2",
+    worlds: ["Polaris", "Zafaria", "Dragonspyre", "Darkmoor"],
+  },
+  {
+    title: "Warhammer 40,000 Mechanicus",
+    worlds: ["Polaris", "Celestia", "Khrysalis", "Darkmoor"],
+  },
+  {
     title: "Warhammer 40,000 Space Marine",
     worlds: ["Polaris", "Zafaria", "Azteca", "Dragonspyre"],
   },

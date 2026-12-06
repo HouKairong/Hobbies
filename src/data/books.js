@@ -49,6 +49,11 @@ const seriesMeta = {
     type: "manga / seria",
     grouping: ["główna seria", "opowiadania", "prequele / spin-offy"],
   },
+  "Warhammer 40,000": {
+    author: "różni autorzy",
+    type: "seria science fiction",
+    grouping: ["Horus Heresy", "powieści osadzone w 41. milenium"],
+  },
 };
 
 const books = {
@@ -198,7 +203,7 @@ const books = {
         {
           title: "Jednooki Orfeusz",
           description:
-            "W Novigradzie organizowany jest właśnie konkurs poetycki, którego główna nagroda wynosi trzy tysiące dukatów. Nie śmierdząc groszem, Geralt i Jaskier postanawiają zarobkowo upiec dwie pieczenie na jednym ogniu, ponieważ w jednej ze wsi pod miastem pojawiło się także zlecenie na potwora. Rychło okazało się jednak, że z opłatą za przekroczenie bram miejskich będzie problem. Biały Wilk jeszcze nigdy wcześniej nie miał okazji walczyć z iżycą, dlatego nie mógł podejrzewać, że dziwaczny stwór ma tendencję dosłownie utylizować samego siebie. Po bestii z Marchwiowego Lasu nie pozostało niemal ani śladu. Nie mogąc przedstawić dowodów na zabicie potwora, przewrotny sołtys nie zgadza się zapłacić za zlecenie. Cała praca idzie na marne, a głód i chłód zagląda w oczy bohaterom. Zdesperowany Jaskier postanawia popytać po karczmach zamurza o możliwość zarobku. Okazja trafia się szybko, aczkolwiek miejsce rozgrzewkowego koncertu nie należy ani do przyjemnych, ani do bezpiecznych. Geraltowi z kolei nie uchodzi uwadze osobliwy widok powozów i furmanek licznie zaparkowanych pod karczmą tak niskiej renomy. Ich przeznaczenie miało wyjawić się zaraz po ostatnim koncercie konkursu poetyckiego, na którym wystąpi nieznany do niedawna trubadur, szybko pnący się jednak po drabinie popularności. Iście zagadkowy fenomen Jednookiego Orfeusza dotarł także do Jaskra zmartwionego wówczas obserwacją, że grafomański ponoć przybłęda zdołał zawładnąć sercem nawet Essi Daven. Podczas wystąpienia szybko wychodzi na jaw, że niezwykłość Orfeusza wcale nie wynikała z jego talentu, lecz będącego częścią instrumentarium magicznej piszczałki zdolnej hipnotyzować całe tłumy. W ten sposób Pompejusz Smyk okazuje się być zwykłym oszustem planującym - niczym szczurołap - wyprowadzić mieszkańców Novigradu poza miasto, podczas gdy jego banda urzędująca w karczmie bez skrępowania plądrować będzie opuszczone przybytki. Nieszczęściu zapobiega posiadający zwiększoną odporność na uroki wiedźmin. Wyrwawszy z rąk szczurołapa magiczny instrument, masowa hipnoza wiodącą ludność Wolnego Miasta na zatracenie zostaje przerwana. Chociaż złoczyńców szybko udaje się pojmać i ukarać, to niestety skąpstwo miejscowych władz nie zna granic. Miast pieniężnej nagrody, Geraltowi zaoferowano możliwość wzięcia bezprocentowego kredytu. Zrezygnowany wiedźmin oraz Jaskier opuszczają bogaty Novigrad, nie zarobiwszy  tam żadnego realnego grosza.",
+            "W Novigradzie organizowany jest właśnie konkurs poetycki, którego główna nagroda wynosi trzy tysiące dukatów. Nie śmierdząc groszem, Geralt i Jaskier postanawiają zarobkowo upiec dwie pieczenie na jednym ogniu, ponieważ w jednej ze wsi pod miastem pojawiło się także zlecenie na potwora. Rychło okazało się jednak, że z opłatą za przekroczenie bram miejskich będzie problem. Biały Wilk jeszcze nigdy wcześniej nie miał okazji walczyć z iżycą, dlatego nie mógł podejrzewać, że dziwaczny stwór ma tendencję dosłownie utylizować samego siebie. Po bestii z Marchwiowego Lasu nie pozostało niemal ani śladu. Nie mogąc przedstawić dowodów na zabicie potwora, przewrotny sołtys nie zgadza się zapłacić za zlecenie. Cała praca idzie na marne, a głód i chłód zagląda w oczy bohaterom. Zdesperowany Jaskier postanawia popytać po karczmach zamurza o możliwość zarobku. Okazja trafia się szybko, aczkolwiek miejsce rozgrzewkowego koncertu nie należy ani do przyjemnych, ani do bezpiecznych. Geraltowi z kolei nie uchodzi uwadze osobliwy widok powozów i furmanek licznie zaparkowanych pod karczmą tak niskiej renomy. Ich przeznaczenie miało wyjawić się zaraz po ostatnim koncercie konkursu poetyckiego, na którym wystąpi nieznany do niedawna trubadur, szybko pnący się jednak po drabinie popularności. Iście zagadkowy fenomen Jednookiego Orfeusza dotarł także do Jaskra zmartwionego wówczas obserwacją, że grafomański ponoć przybłęda zdołał zawładnąć sercem nawet Essi Daven. Podczas wystąpienia szybko wychodzi na jaw, że niezwykłość Orfeusza wcale nie wynikała z jego talentu, lecz będącego częścią instrumentarium magicznej piszczałki zdolnej hipnotyzować całe tłumy. W ten sposób Pompejusz Smyk okazuje się być zwykłym oszustem planującym - niczym szczurołap - wyprowadzić mieszkańców Novigradu poza miasto, podczas gdy jego banda urzęduje w karczmie bez skrępowania plądrować będzie opuszczone przybytki. Nieszczęściu zapobiega posiadający zwiększoną odporność na uroki wiedźmin. Wyrwawszy z rąk szczurołapa magiczny instrument, masowa hipnoza wiodącą ludność Wolnego Miasta na zatracenie zostaje przerwana. Chociaż złoczyńców szybko udaje się pojmać i ukarać, to niestety skąpstwo miejscowych władz nie zna granic. Miast pieniężnej nagrody, Geraltowi zaoferowano możliwość wzięcia bezprocentowego kredytu. Zrezygnowany wiedźmin oraz Jaskier opuszczają bogaty Novigrad, nie zarobiwszy  tam żadnego realnego grosza.",
         },
         {
           title: "Lutnia, i to wszystko",
@@ -266,7 +271,7 @@ const books = {
         {
           title: "Lekcja samotności",
           description:
-            "Opowiadanie poświęcone pustce, izolacji i psychologicznym skutkom życia w świecie, w którym bohaterowie często są zmuszeni samodzielnie nosić swoje cierpienie i wybory.",
+            "Opowiadanie poświęcone pustce, izolacji i psychologicznych skutkach życia w świecie, w którym bohaterowie często są zmuszeni samodzielnie nosić swoje cierpienie i wybory.",
         },
         {
           title: "Nie będzie śladu",
@@ -1349,7 +1354,7 @@ const books = {
     {
       title: "Część trzecia",
       description:
-        "Sokrates zwraca się teraz tylko do tych sędziów, którzy skazali go na śmierć i zapowiada, że skazanie jego, starca, któremu i tak niewiele pozostało lat życia, na śmierć już niedługo ściągnie na miasto hańbę. Twierdzi, że przegrał nie dlatego, że zabrakło mu argumentów, lecz dlatego, że nie chciał zniżać się do sztuczek i grania na emocjach sądu, płaczów i jęków, do których zwykle uciekali się podsądni. Powtarza, że ani w sądzie, ani na wojnie, ani ja, ani ktokolwiek inny nie powinien o tym przemyśliwać, aby śmierci ujść (39a). Jeszcze raz zapowiada swoim sędziom, że kara jaka ich spotka po śmierci Sokratesa, będzie znacznie cięższa niż śmierć – potępienie innych, młodszych od niego. Następnie kieruje słowa pocieszenia do tych sędziów, którzy głosowali za jego uniewinnieniem. Twierdzi, że jego dobry duch, który zwykle zawsze przestrzegał go przed niebezpieczeństwem, tym razem nie sprzeciwiał się, kiedy wychodził z domu i szedł do sądu. Można to uznać za znak, że śmierć jest czymś dobrym dla niego. Śmierć jest albo całkowitym unicestwieniem ciała i duszy, w którym człowiek nie odczuwa już żadnych wrażeń, i tym samym uwolnieniem od wszelkich trosk, albo jakimś przeobrażeniem i przeniesieniem się duszy w inne miejsce – do Hadesu, gdzie Sokrates będzie mógł spotkać dawnych bohaterów i poetów i dalej prowadzić z nimi swoje dysputy. Na koniec Sokrates mówi, że nie chowa wielkiej urazy do oskarżycieli i sędziów, którzy go skazali, i prosi o opiekę nad swoimi synami, aby ci wartości moralne przedkładali nad dobra materialne i egoizm.",
+        "Sokrates zwraca się teraz tylko do tych sędziów, którzy skazali go na śmierć i zapowiada, że skazanie jego, starca, któremu i tak niewiele pozostało lat życia, na śmierć już niedługo ściągnie na miasto hańbę. Twierdzi, że przegrał nie dlatego, że zabrakło mu argumentów, lecz dlatego, że nie chciał zniżać się do sztuczek i grania na emocjach sądu, płaczów i jęków, do których zwykle uciekali się podsądni. Powtarza, że ani w sądzie, ani na wojnie, ani ja, ani ktokolwiek inny nie powinien o tym przemyśliwać, aby śmierci ujść (39a). Jeszcze raz zapowiada swoim sędziom, że kara jaka ich spotka po śmierci, będzie znacznie cięższa niż śmierć – potępienie innych, młodszych od niego. Następnie kieruje słowa pocieszenia do tych sędziów, którzy głosowali za jego uniewinnieniem. Twierdzi, że jego dobry duch, który zwykle zawsze przestrzegał go przed niebezpieczeństwem, tym razem nie sprzeciwiał się, kiedy wychodził z domu i szedł do sądu. Można to uznać za znak, że śmierć jest czymś dobrym dla niego. Śmierć jest albo całkowitym unicestwieniem ciała i duszy, w którym człowiek nie odczuwa już żadnych wrażeń, i tym samym uwolnieniem od wszelkich trosk, albo jakimś przeobrażeniem i przeniesieniem się duszy w inne miejsce – do Hadesu, gdzie Sokrates będzie mógł spotkać dawnych bohaterów i poetów i dalej prowadzić z nimi swoje dysputy. Na koniec Sokrates mówi, że nie chowa wielkiej urazy do oskarżycieli i sędziów, którzy go skazali, i prosi o opiekę nad swoimi synami, aby ci wartości moralne przedkładali nad dobra materialne i egoizm.",
     },
   ],
   "Death Note": [
@@ -1449,6 +1454,55 @@ const books = {
       title: "Death Note L Change The World",
       description:
         "Powieść będąca adaptacją filmu o tym samym tytule. Dzieje się w uniwersum filmowym, nie mangowym",
+    },
+  ],
+  "Warhammer 40,000": [
+    {
+      entryType: "Horus Heresy",
+      title: "Horus Rising",
+      description:
+        "Pierwsza powieść cyklu Horus Heresy. Epopeja o początkach Wielkiej Wyprawy, dojrzewaniu Horusa jako Wojennego Przywódcy Imperium i pierwszych pęknięciach w obliczu ambicji, polityki i kosmicznych wpływów.",
+    },
+    {
+      entryType: "Horus Heresy",
+      title: "The First Heretic",
+      description:
+        "Powieść pokazująca drogi Lorgara i Word Bearers, którzy po upadku wiary w Imperatora szukają nowego przekonania i stają się pierwszymi apostołami przyszłej herezji.",
+    },
+    {
+      title: "Rynn's World",
+      description:
+        "Historia obrony świata Rynn's World przed inwazją Orków, przedstawiona przez losy Crimson Fists i ich walkę o przetrwanie wbrew ogromnej przewadze wroga.",
+    },
+    {
+      title: "Bloodlines",
+      description:
+        "Mroczny thriller o sojuszach, przemocy i tajemnicach we wszechświecie Warhammer 40,000, w którym bohaterowie muszą mierzyć się z konsekwencjami krwawej przeszłości i zdrady.",
+    },
+    {
+      title: "Valedor",
+      description:
+        "Opowieść o starciu Eldarów i sił Imperium na strategicznie ważnym świecie. Konflikt odsłania cenę wojny, pradawne tajemnice i trudne decyzje obu stron.",
+    },
+    {
+      title: "Daemon World",
+      description:
+        "Powieść o świecie opanowanym przez moce Chaosu, gdzie siły Imperium oraz rozmaite frakcje walczą o przetrwanie pośród diabolicznej rzeczywistości i podstępnych wpływów.",
+    },
+    {
+      title: "Space Wolf",
+      description:
+        "Początek sagi o Ragnarze Blackmane — młodym wojowniku, który przechodzi ciężkie próby, trening i przemianę w brutalnym świecie Space Wolves.",
+    },
+    {
+      title: "Broken Sword",
+      description:
+        "Historia walki i rozpaczy osadzona w ponurym uniwersum Warhammer 40,000, skupiona na cenie lojalności oraz starciu z przemożnym wrogiem.",
+    },
+    {
+      title: "Xenos",
+      description:
+        "Pierwsza powieść o Eisenhornie, agentach Inkwizycji i fanatycznej walce z obcymi wpływami, zbrodnią i herezją w Imperium.",
     },
   ],
 };

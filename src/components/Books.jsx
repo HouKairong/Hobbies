@@ -244,6 +244,16 @@ const relatedMediaAliases = {
     "Dragons Nine Realms",
   ],
   "Obrona Sokratesa": ["Sokrates", "Platon"],
+  "Warhammer 40,000": [
+    "Warhammer 40,000",
+    "Warhammer 40,000 Dawn of War",
+    "Warhammer 40,000 Dawn of War 2",
+    "Warhammer 40,000 Mechanicus",
+    "Warhammer 40,000 Space Marine",
+    "Warhammer 40,000 Space Marine 2",
+    "Warhammer 40,000 Boltgun",
+    "Warhammer 40,000 Boltgun 2",
+  ],
 };
 
 const excludedRelatedTitles = {
@@ -843,6 +853,7 @@ const Books = () => {
     "Obrona Sokratesa": "Aquila",
     "Death Note": "Wysteria, Dragonspyre",
     "Królestwo Kwarcu": "Wizard City, Dragonspyre",
+    "Warhammer 40,000": "Polaris, Dragonspyre, Darkmoor, Celestia",
   };
 
   const openBookTarget = (title) => {
@@ -1115,6 +1126,24 @@ const Books = () => {
           "Wiedźmin Ronin",
           "A Case of Death and Honey",
           "Sherlock Holmes and The Nine-Dragon Sigil",
+        ],
+      },
+    ],
+    "Warhammer 40,000": [
+      {
+        title: "Horus Heresy",
+        books: ["Horus Rising", "The First Heretic"],
+      },
+      {
+        title: "Pozostałe powieści",
+        books: [
+          "Rynn's World",
+          "Bloodlines",
+          "Valedor",
+          "Daemon World",
+          "Space Wolf",
+          "Broken Sword",
+          "Xenos",
         ],
       },
     ],

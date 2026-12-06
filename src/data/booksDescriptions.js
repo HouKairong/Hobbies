@@ -189,6 +189,16 @@ const booksDescriptions = {
     description:
       "Kompendium historii i interpretacji piekła w literaturze, religii i sztuce — od starożytności po współczesne interpretacje. Książka pokazuje, że obraz piekła nie jest jedynie motywem religijnym, lecz także narzędziem do opisu ludzkiej winy, strachu, represji i komplikacji moralnych. W tej perspektywie piekło staje się metaforą nie tylko zaświatów, ale też ludzkiej psychiki, sprawiedliwości i niepokoju o grzech, który nie daje się łatwo wymazać.",
   },
+  "Warhammer 40,000": {
+    world: "Polaris, Dragonspyre, Darkmoor, Celestia",
+    protagonist:
+      "Lorgar, Horus, Eisenhorn, Ragnar Blackmane i inne bohaterowie Imperium",
+    antagonist: "Siły Chaosu, Orkowie, obcy i herezja",
+    location: "Imperium Ludzkości, 30. i 41. milenium",
+    why: "Książki osadzają się w brutalnym i rozległym uniwersum Warhammer 40,000, które rozwija motywy obecne także w grach i innych dziełach o wojnie, herezji, Imperium oraz Chaosie. Ponury militarystyczny klimat nawiązuje do Polaris i Dragonspyre, a tajemnice starożytnych ras i grobowce Necronów do Celestii i Darkmoor.",
+    description:
+      "Kategoria obejmuje powieści Horus Heresy oraz samodzielne historie z uniwersum Warhammer 40,000. Ich bohaterowie obejmują legendarnych dowódców Legions Astartes, agentów Inkwizycji, kosmicznych Marines i obrońców świata zagrożonego przez Orków, Eldarów, Necronów oraz siły Chaosu. Wspólnym motywem jest konflikt między lojalnością, fanatyzmem i przeznaczeniem w galaktyce, w której trwa nieustanna wojna.",
+  },
 };
 
 export default booksDescriptions;
