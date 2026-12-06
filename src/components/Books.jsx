@@ -93,7 +93,13 @@ const chinaMovieExplicitAliases = [
 ];
 
 const relatedMediaAliases = {
-  Wiedźmin: ["Wiedźmin", "Wiedźmin 1", "Wiedźmin 2", "Wiedźmin 3"],
+  Wiedźmin: [
+    "Wiedźmin",
+    "Wiedźmin 1",
+    "Wiedźmin 2",
+    "Wiedźmin 3",
+    "Supernatural",
+  ],
   "Pieśń Lodu i Ognia": [
     "Gra o Tron",
     "Game of Thrones",
@@ -101,6 +107,7 @@ const relatedMediaAliases = {
     "Ród Smoka",
     "Rycerz Siedmiu Królestw",
     "A Song of Ice and Fire",
+    "Attack on Titan",
   ],
   "Sherlock Holmes": [
     "Sherlock Holmes",
@@ -110,7 +117,7 @@ const relatedMediaAliases = {
     "Sherlock Holmes Chapter One",
     "Sherlock Holmes The Awakened",
     "Sherlock Holmes Gra Cieni",
-    "Holmes i Watson",
+    "Assassin's Creed Syndicate",
     "Enola Holmes",
     "Enola Holmes 2",
     "Enola Holmes 3",
@@ -192,6 +199,7 @@ const relatedMediaAliases = {
     "Hannibal",
     "Marianne",
     "Chilling Adventures of Sabrina",
+    "Supernatural",
     "Po drugiej stronie muru",
     "Hazbin Hotel",
     "Helluva Boss",
@@ -468,7 +476,13 @@ const getRelatedMedia = (seriesName) => {
                       target: "Dragons Nine Realms",
                     },
                   ]
-                : gameMatches;
+                : seriesName === "Sherlock Holmes"
+                  ? gameMatches.filter(
+                      (title) =>
+                        normalizeTitle(title) !==
+                        normalizeTitle("Assassin's Creed"),
+                    )
+                  : gameMatches;
 
   const relatedMedia = {
     games: filteredGameMatches,
@@ -638,7 +652,15 @@ const getRelatedMedia = (seriesName) => {
                       ]
                     : seriesName === "Boska Komedia"
                       ? boskaKomediaSectionTitles
-                      : findMatches(movieTitles.map((title) => ({ title }))),
+                      : seriesName === "Sherlock Holmes"
+                        ? findMatches(
+                            movieTitles.map((title) => ({ title })),
+                          ).filter(
+                            (title) =>
+                              normalizeTitle(title) !==
+                              normalizeTitle("Assassin's Creed"),
+                          )
+                        : findMatches(movieTitles.map((title) => ({ title }))),
     books:
       seriesName === "Wiedźmin"
         ? [

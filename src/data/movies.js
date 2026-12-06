@@ -332,11 +332,6 @@ const movies = {
             "Kontynuacja przygód Holmesa, w której staje do walki z arcywrogiem, profesor Moriartym, w serii inteligentnych zagadek i intryg.",
         },
         {
-          title: "Holmes i Watson",
-          description:
-            "Komediowa interpretacja przygód Sherlocka Holmesa i doktora Watsona, pełna humoru i absurdalnych sytuacji.",
-        },
-        {
           title: "Enola Holmes",
           description:
             "Film skupiający się na młodszej siostrze Sherlocka, Enoli, która wyrusza na własną przygodę detektywistyczną, odkrywając tajemnice rodziny i Londynu.",
@@ -825,11 +820,6 @@ const movies = {
           title: "Sherlock Holmes Gra Cieni",
           description:
             "Kontynuacja przygód Holmesa, w której staje do walki z arcywrogiem, profesor Moriartym, w serii inteligentnych zagadek i intryg.",
-        },
-        {
-          title: "Holmes i Watson",
-          description:
-            "Komediowa interpretacja przygód Sherlocka Holmesa i doktora Watsona, pełna humoru i absurdalnych sytuacji.",
         },
         {
           title: "Enola Holmes",
@@ -1495,11 +1485,6 @@ const movies = {
             title: "Sherlock Holmes Gra Cieni",
             description:
               "Kontynuacja przygód Holmesa, w której staje do walki z arcywrogiem, profesor Moriartym, w serii inteligentnych zagadek i intryg.",
-          },
-          {
-            title: "Holmes i Watson",
-            description:
-              "Komediowa interpretacja przygód Sherlocka Holmesa i doktora Watsona, pełna humoru i absurdalnych sytuacji.",
           },
           {
             title: "Enola Holmes",
